@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.daloopa.com)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 5 node:*)",
+      "Bash(node -e:*)",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(npm start)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "Bash(echo $ANTHROPIC_API_KEY)",
+      "Bash(xargs cat:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
